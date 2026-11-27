@@ -8,3 +8,8 @@ addButton.addEventListener("click", function() {
     count = count + 1;
     countDisplay.textContent = count;
 });
+
+resetBtn.addEventListener("click", function(){
+    count = 0;
+    countDisplay.textContent = count;
+})
